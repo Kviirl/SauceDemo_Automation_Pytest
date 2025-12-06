@@ -1,0 +1,28 @@
+{
+  "data": [
+    {
+      "userEmail": "standard_user",
+      "userPassword": "secret_sauce",
+      "productName": "Sauce Labs Bolt T-Shirt",
+      "firstname": "mel",
+      "lastname": "losanta",
+      "zip_code": "1118"
+    },
+    {
+      "userEmail": "locked_out_user",
+      "userPassword": "secret_sauce",
+      "productName": "Sauce Labs Onesie",
+      "firstname": "mel",
+      "lastname": "losanta",
+      "zip_code": "1118"
+    },
+    {
+      "userEmail": "problem_user",
+      "userPassword": "secret_sauce",
+      "productName": "Sauce Labs Bike Light",
+      "firstname": "mel",
+      "lastname": "losanta",
+      "zip_code": "1118"
+    }
+  ]
+}
