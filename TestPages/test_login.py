@@ -21,7 +21,10 @@ def test_e2e(browserInstance,test_list_item):
     print(shop_page.getTitle())
     checkout_confirmation = shop_page.go_to_cart()
     checkout_confirmation.checkout()
-    checkout_confirmation.enter_details(test_list_item["firstname"], test_list_item["lastname"], test_list_item["postal"])
-    checkout_confirmation.validate_order()
+    checkout_confirmation.enter_details(test_list_item["firstname"], test_list_item["lastname"], test_list_item["zip_code"])
+    print(checkout_confirmation.getTitle())
+    checkout_overview = checkout_confirmation.overview()
+    checkout_overview.checkout_order()
+    print(checkout_overview.getTitle())
 
 
